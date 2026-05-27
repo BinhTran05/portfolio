@@ -1,0 +1,236 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Cá Nhân</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ICON -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container header">
+
+            <div class="logo">Quang Bình</div>
+
+            <nav>
+                <ul>
+                    <li><a href="#home">Trang chủ</a></li>
+                    <li><a href="#about">Giới thiệu</a></li>
+                    <li><a href="#skills">Kỹ năng</a></li>
+                    <li><a href="#projects">Dự án</a></li>
+                    <li><a href="#contact">Liên hệ</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="container hero-content">
+
+            <div class="hero-left">
+
+                <p class="hello">Xin chào 👋</p>
+
+                <h1>
+                    Tôi là <span>Trần Quang Bình</span>
+                </h1>
+
+                <h2>Sinh viên khoa CNTT</h2>
+
+                <p class="desc">
+                    Thiết kế giao diện hiện đại, responsive
+                    và tối ưu trải nghiệm người dùng.
+                </p>
+
+                <div class="hero-btn">
+                    <a href="#projects" class="btn-primary">Xem dự án</a>
+                    <a href="#contact" class="btn-outline">Liên hệ</a>
+                </div>
+
+                <div class="social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+
+            </div>
+
+            <div class="hero-right">
+
+                <div class="avatar-box">
+                    <img src="images/avatar1.jpg" alt="">
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+
+        <div class="container about-content">
+
+            <div class="about-img">
+                <img src="images/avatar2.jpg" alt="">
+            </div>
+
+            <div class="about-text">
+
+                <h2>Giới thiệu</h2>
+
+                <p>
+                    Em là sinh viên ngành Công nghệ thông tin,
+                    hiện đang theo học môn Lập trình Front-End nhóm 2 của thầy Võ Văn Thành.
+                </p>
+
+                <p>
+                    Có kinh nghiệm xây dựng website bằng HTML, CSS.
+                </p>
+
+                <div class="info">
+
+                    <div>
+                        <strong>Họ tên:</strong>
+                        Trần Quang Bình
+                    </div>
+
+                    <div>
+                        <strong>Email:</strong>
+                        23T1020054@gmail.com
+                    </div>
+
+                    <div>
+                        <strong>Địa chỉ:</strong>
+                        98 Trần Phú, Huế, Việt Nam
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="skills" id="skills">
+
+        <div class="container">
+
+            <div class="section-title">
+                <h2>Kỹ năng</h2>
+            </div>
+
+            <div class="skill-grid">
+
+                <div class="skill-card">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML5</h3>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <h3>CSS3</h3>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript</h3>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fab fa-react"></i>
+                    <h3>ReactJS</h3>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECT -->
+    <section class="projects" id="projects">
+
+        <div class="container">
+
+            <div class="section-title">
+                <h2>Dự án nổi bật</h2>
+            </div>
+
+            <div class="project-grid">
+
+                <div class="project-card">
+                    <img src="images/project1.jpg" alt="">
+
+                    <div class="project-info">
+                        <h3>Hệ thống quản lý SPA</h3>
+                        <p>Thiết kế hệ thống hỗ trợ các tiệm SPA.</p>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="images/project2.jpg" alt="">
+
+                    <div class="project-info">
+                        <h3>Website Điểm Danh QR.</h3>
+                        <p>Hệ thống điểm danh bằng QR code.</p>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="images/project3.jpg" alt="">
+
+                    <div class="project-info">
+                        <h3>Hệ thống quản lý sinh viên.</h3>
+                        <p>Thiết kế hệ thống trợ giúp việc quản lý sinh viên.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+        <div class="container">
+
+            <div class="section-title">
+                <h2>Liên hệ</h2>
+            </div>
+
+            <form class="contact-form">
+
+                <input type="text" placeholder="Họ tên">
+
+                <input type="email" placeholder="Email">
+
+                <textarea placeholder="Nội dung"></textarea>
+
+                <button type="submit">Gửi liên hệ</button>
+
+            </form>
+
+        </div>
+
+    </section>
+    <footer>
+        <p>© 2026 - Portfolio Trần Quang Bình</p>
+    </footer>
+
+</body>
+</html>
